@@ -23,6 +23,8 @@ After taking these inputs, the model outputs the **predicted crop**.
 - Pickle (to save/load the trained model)
 - GitHub (for version control and deployment)
 
+## **Live LINK: https://projectsamarthcrop.streamlit.app**
+
 ## **Installation**
 1. Clone the repository:
 ```bash
